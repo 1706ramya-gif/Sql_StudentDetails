@@ -1,0 +1,30 @@
+
+CREATE DATABASE StudentDB;
+
+USE StudentDB;
+
+CREATE TABLE Students (
+    StudentID INT PRIMARY KEY,
+    StudentName VARCHAR(50),
+    Department VARCHAR(30),
+    Marks INT
+);
+
+INSERT INTO Students VALUES
+(101, 'Ramya', 'ECE', 450),
+(102, 'Priya', 'CSE', 420),
+(103, 'Kaviya', 'IT', 430);
+
+SELECT * FROM Students;
+
+SELECT * FROM Students
+WHERE StudentID = 101;
+
+UPDATE Students
+SET Marks = 460
+WHERE StudentID = 101;
+
+DELETE FROM Students
+WHERE StudentID = 103;
+
+SELECT * FROM Students;
